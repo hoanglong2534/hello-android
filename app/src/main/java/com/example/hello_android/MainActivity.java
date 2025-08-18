@@ -1,6 +1,8 @@
 package com.example.hello_android;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +22,15 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+    }
+
+    public void handleClick(View view){
+        TextView textView = findViewById(R.id.textView);
+        textView.setVisibility(View.VISIBLE);
+    }
+
+    public void handleClickDelete(View view){
+        TextView textView = findViewById(R.id.textView);
+        textView.setVisibility(View.INVISIBLE);
     }
 }
